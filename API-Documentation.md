@@ -1,7 +1,3 @@
-# ViaChina API access
-
-## Introduction
-
 The ViaChina API is based on RESTful principles. It uses standard HTTP verbs and URLs to grant access to it's functionality. Requests can be made as www-form-url-encoded or as JSON, all responses will be in the JSON format.
 
 ## Available objects
