@@ -74,6 +74,12 @@ HTTP/1.1 422 Unprocessable Entity
 
 ### Attributes
 
+#### API control attributes
+
+Name | Settable/Readable | Type | Description
+------------- | ------------- | ------------- | -------------
+pdf_label_paper_size | request | String | Can be either 'A4' for large sheets or 'A6' for thermal printer labels
+
 #### Main order attributes
 
 Name | Settable/Readable | Type | Description
@@ -154,7 +160,8 @@ In the response you will receive Base64-encoded PDF representation in the field 
 ```
 $ curl -H "Authorization: Bearer 4b00c2cbffba2d16d24dd8adf0e843e6b143b54dbf800ce7ef12d431927ef63f" \
   -X POST \
-  -d "order[client_reference]=ABCDEFG1234&\
+  -d "pdf_label_paper_size=A4&\
+  order[client_reference]=ABCDEFG1234&\
   order[service]=DDP2&\
   order[bag]=12&\
   order[pallet]=38&\
